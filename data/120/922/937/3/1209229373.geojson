@@ -27,6 +27,12 @@
     "lbl:bbox":"22.54588,42.99181,22.58588,43.03181",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8940235610659: \"c3484572-9765-46d2-aeec-6a13cd9b0943\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":792041
+        "gn:id":792041,
+        "ovtr:id":"c3484572-9765-46d2-aeec-6a13cd9b0943"
     },
     "wof:country":"RS",
     "wof:geomhash":"76702dd41be0937a011592f78a791794",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209229373,
-    "wof:lastmodified":1566612161,
+    "wof:lastmodified":1796066469,
     "wof:name":"Carev Del",
     "wof:parent_id":85633755,
     "wof:placetype":"locality",

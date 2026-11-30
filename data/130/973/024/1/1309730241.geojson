@@ -26,6 +26,12 @@
     "lbl:bbox":"22.46052,42.52794,22.50052,42.56794",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8396153194399: \"d36c5f74-60d6-4002-9034-6528a5ec6056\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":862200
+        "gn:id":862200,
+        "ovtr:id":"d36c5f74-60d6-4002-9034-6528a5ec6056"
     },
     "wof:country":"RS",
     "wof:geomhash":"8aa2e85759a1d7dd59445ceaf736bb47",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309730241,
-    "wof:lastmodified":1566612475,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kovaceva Mahala",
     "wof:parent_id":1108809861,
     "wof:placetype":"locality",

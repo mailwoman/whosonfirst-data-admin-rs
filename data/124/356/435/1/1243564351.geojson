@@ -27,6 +27,12 @@
     "lbl:bbox":"22.1099,43.36853,22.1499,43.40853",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8612061223414: \"532af0f4-bf21-40c1-a913-422ffefcbb8a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":790893
+        "gn:id":790893,
+        "ovtr:id":"532af0f4-bf21-40c1-a913-422ffefcbb8a"
     },
     "wof:country":"RS",
     "wof:geomhash":"895afa8c51567d0c7c2afb0c39b8e613",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1243564351,
-    "wof:lastmodified":1566612636,
+    "wof:lastmodified":1796066469,
     "wof:name":"Durinac",
     "wof:parent_id":1108810105,
     "wof:placetype":"locality",

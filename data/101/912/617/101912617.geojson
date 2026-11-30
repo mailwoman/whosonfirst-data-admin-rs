@@ -14,6 +14,13 @@
     "lbl:longitude":19.699748,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3191376: \"\u0160abac\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3191376"
+        }
+    ],
     "mps:latitude":44.750389,
     "mps:longitude":19.699748,
     "mz:hierarchy_label":1,
@@ -48,6 +55,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":3191376,
         "gp:id":536498,
         "qs_pg:id":1078943
     },
@@ -64,7 +72,7 @@
         }
     ],
     "wof:id":101912617,
-    "wof:lastmodified":1579805027,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sabac",
     "wof:parent_id":1108810061,
     "wof:placetype":"locality",

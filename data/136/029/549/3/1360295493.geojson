@@ -27,6 +27,12 @@
     "lbl:bbox":"20.39939,43.87072,20.43939,43.91072",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8233348652747: \"e76bcc8e-d726-4a2b-aac1-ee46fdbf5a9f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":862709
+        "gn:id":862709,
+        "ovtr:id":"e76bcc8e-d726-4a2b-aac1-ee46fdbf5a9f"
     },
     "wof:country":"RS",
     "wof:geomhash":"99597fb1c7c5c9dcad237bfc89989d12",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1360295493,
-    "wof:lastmodified":1566612425,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baluga Ljubicka",
     "wof:parent_id":1108809867,
     "wof:placetype":"locality",

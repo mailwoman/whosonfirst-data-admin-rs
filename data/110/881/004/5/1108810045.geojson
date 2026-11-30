@@ -14,6 +14,13 @@
     "lbl:longitude":21.506184,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 786690: \"Prokuplje\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/786690"
+        }
+    ],
     "meso:adm1_alt":"Topli\u010dki",
     "meso:adm1_alt2":"Toplica",
     "meso:adm1_loc":"\u0422\u043e\u043f\u043b\u0438\u0447\u043a\u0438",
@@ -117,7 +124,9 @@
         404228357
     ],
     "wof:breaches":[],
-    "wof:concordances":{},
+    "wof:concordances":{
+        "gn:id":786690
+    },
     "wof:country":"RS",
     "wof:created":1486594778,
     "wof:geomhash":"883438874ae6362e15184397521c8406",
@@ -131,7 +140,7 @@
         }
     ],
     "wof:id":1108810045,
-    "wof:lastmodified":1566612323,
+    "wof:lastmodified":1796066469,
     "wof:name":"Prokuplje",
     "wof:parent_id":85688261,
     "wof:placetype":"localadmin",

@@ -27,6 +27,12 @@
     "lbl:bbox":"20.20556,43.83278,20.24556,43.87278",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8655403828938: \"b14c9167-c770-416e-872e-ce3657398ef3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,7 +42,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":837184
+        "gn:id":837184,
+        "ovtr:id":"b14c9167-c770-416e-872e-ce3657398ef3"
     },
     "wof:country":"RS",
     "wof:geomhash":"5d02f99ca83ea5d08ba6668a768a043d",
@@ -47,7 +54,7 @@
         }
     ],
     "wof:id":1209329161,
-    "wof:lastmodified":1566612180,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jovasevici",
     "wof:parent_id":85633755,
     "wof:placetype":"locality",

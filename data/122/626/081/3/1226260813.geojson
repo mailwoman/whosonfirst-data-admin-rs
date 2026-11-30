@@ -27,6 +27,12 @@
     "lbl:bbox":"22.27847,42.83462,22.31847,42.87462",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8872227133596: \"6769abbe-3194-46f6-a78b-8b5552c1e6a0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":835242
+        "gn:id":835242,
+        "ovtr:id":"6769abbe-3194-46f6-a78b-8b5552c1e6a0"
     },
     "wof:country":"RS",
     "wof:geomhash":"8d8168040a8158d8c49029b8e4bad4a2",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226260813,
-    "wof:lastmodified":1566612757,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pacukovi",
     "wof:parent_id":1108809877,
     "wof:placetype":"locality",

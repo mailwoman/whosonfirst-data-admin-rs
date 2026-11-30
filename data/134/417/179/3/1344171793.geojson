@@ -27,6 +27,12 @@
     "lbl:bbox":"19.6524,43.21626,19.6924,43.25626",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8999910358357: \"905d6467-3957-4c94-96b1-6296a709ee70\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3306414
+        "gn:id":3306414,
+        "ovtr:id":"905d6467-3957-4c94-96b1-6296a709ee70"
     },
     "wof:country":"RS",
     "wof:geomhash":"1252ebfff550e186112a3a8079c36642",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1344171793,
-    "wof:lastmodified":1566611882,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bjelohova",
     "wof:parent_id":1108810043,
     "wof:placetype":"locality",

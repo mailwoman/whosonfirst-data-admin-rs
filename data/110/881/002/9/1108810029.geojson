@@ -14,6 +14,13 @@
     "lbl:longitude":22.608538,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 787050: \"Pirot\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/787050"
+        }
+    ],
     "meso:adm1_alt":"Pirotski",
     "meso:adm1_alt2":"Pirot",
     "meso:adm1_loc":"\u041f\u0438\u0440\u043e\u0442\u0441\u043a\u0438",
@@ -168,7 +175,9 @@
         404228357
     ],
     "wof:breaches":[],
-    "wof:concordances":{},
+    "wof:concordances":{
+        "gn:id":787050
+    },
     "wof:country":"RS",
     "wof:created":1486594777,
     "wof:geomhash":"ff9fe449148c5f3560de8d064a2f9617",
@@ -182,7 +191,7 @@
         }
     ],
     "wof:id":1108810029,
-    "wof:lastmodified":1566612324,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pirot",
     "wof:parent_id":85688303,
     "wof:placetype":"localadmin",

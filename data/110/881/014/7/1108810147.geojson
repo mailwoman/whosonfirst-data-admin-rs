@@ -14,6 +14,13 @@
     "lbl:longitude":21.924795,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 784227: \"Vranje\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/784227"
+        }
+    ],
     "meso:adm1_alt":"P\u010dinjski",
     "meso:adm1_alt2":"P\u010dinja",
     "meso:adm1_loc":"\u041f\u0447\u0438\u045a\u0441\u043a\u0438",
@@ -180,7 +187,9 @@
         404228357
     ],
     "wof:breaches":[],
-    "wof:concordances":{},
+    "wof:concordances":{
+        "gn:id":784227
+    },
     "wof:country":"RS",
     "wof:created":1486594790,
     "wof:geomhash":"a0d58c24b4580965fb61002e0b80933e",
@@ -194,7 +203,7 @@
         }
     ],
     "wof:id":1108810147,
-    "wof:lastmodified":1566612316,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vranje",
     "wof:parent_id":85688223,
     "wof:placetype":"localadmin",

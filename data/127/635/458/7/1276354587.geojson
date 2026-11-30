@@ -27,6 +27,12 @@
     "lbl:bbox":"22.05353,43.83489,22.09353,43.87489",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8139035493248: \"10df11c5-b003-4d7f-9988-08d5898e1605\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":787545
+        "gn:id":787545,
+        "ovtr:id":"10df11c5-b003-4d7f-9988-08d5898e1605"
     },
     "wof:country":"RS",
     "wof:geomhash":"b1c54a6b18c29daaa469cd79292fbdc9",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276354587,
-    "wof:lastmodified":1566612067,
+    "wof:lastmodified":1796066469,
     "wof:name":"Osnic Bukova",
     "wof:parent_id":1108809857,
     "wof:placetype":"locality",

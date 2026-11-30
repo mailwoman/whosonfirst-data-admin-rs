@@ -27,6 +27,12 @@
     "lbl:bbox":"21.01169,43.36096,21.05169,43.40096",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8071192507841: \"f673f37b-617f-4178-ac20-920e460bee9d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":835293
+        "gn:id":835293,
+        "ovtr:id":"f673f37b-617f-4178-ac20-920e460bee9d"
     },
     "wof:country":"RS",
     "wof:geomhash":"328053165db55532526613d4066b329a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309923755,
-    "wof:lastmodified":1566612475,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dertevci",
     "wof:parent_id":1108809863,
     "wof:placetype":"locality",

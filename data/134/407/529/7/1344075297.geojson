@@ -27,6 +27,12 @@
     "lbl:bbox":"19.18472,44.39194,19.22472,44.43194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8157120486197: \"976e508c-42a4-4a47-9ebc-474f33954680\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3240163
+        "gn:id":3240163,
+        "ovtr:id":"976e508c-42a4-4a47-9ebc-474f33954680"
     },
     "wof:country":"RS",
     "wof:geomhash":"18b41812592e41f163b7bf557cfe43c2",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1344075297,
-    "wof:lastmodified":1566611835,
+    "wof:lastmodified":1796066469,
     "wof:name":"Popovici",
     "wof:parent_id":1108809971,
     "wof:placetype":"locality",

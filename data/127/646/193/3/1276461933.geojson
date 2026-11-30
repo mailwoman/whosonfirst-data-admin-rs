@@ -27,6 +27,12 @@
     "lbl:bbox":"20.58885,43.86833,20.62885,43.90833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8761302138753: \"26a05128-4b70-45c5-9d60-330d1cc8185e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":862724
+        "gn:id":862724,
+        "ovtr:id":"26a05128-4b70-45c5-9d60-330d1cc8185e"
     },
     "wof:country":"RS",
     "wof:geomhash":"05da63a85ff5ee2a9ea400a90717dd92",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276461933,
-    "wof:lastmodified":1566612097,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dacevici",
     "wof:parent_id":1108809867,
     "wof:placetype":"locality",

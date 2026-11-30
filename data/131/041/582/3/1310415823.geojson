@@ -27,6 +27,12 @@
     "lbl:bbox":"19.65806,43.91167,19.69806,43.95167",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8574756261875: \"6f5cfe86-b68d-487d-a266-7798e78caaf1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3319221
+        "gn:id":3319221,
+        "ovtr:id":"6f5cfe86-b68d-487d-a266-7798e78caaf1"
     },
     "wof:country":"RS",
     "wof:geomhash":"4947bf45208befb7ea36df189c7c003a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310415823,
-    "wof:lastmodified":1566612333,
+    "wof:lastmodified":1796066469,
     "wof:name":"Duricici",
     "wof:parent_id":1108809833,
     "wof:placetype":"locality",

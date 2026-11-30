@@ -27,6 +27,12 @@
     "lbl:bbox":"20.18615,43.84939,20.22615,43.88939",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8690630596293: \"789395e5-dd9c-4c59-a37c-f96fa6629fd2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":837176
+        "gn:id":837176,
+        "ovtr:id":"789395e5-dd9c-4c59-a37c-f96fa6629fd2"
     },
     "wof:country":"RS",
     "wof:geomhash":"573518abb68d0af95e524e9a65b9b352",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260303905,
-    "wof:lastmodified":1566612285,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sadljike",
     "wof:parent_id":1108809965,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"19.79,43.83556,19.83,43.87556",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8936486765464: \"19cf522f-4159-4a49-9c50-b369c897cec3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3319077
+        "gn:id":3319077,
+        "ovtr:id":"19cf522f-4159-4a49-9c50-b369c897cec3"
     },
     "wof:country":"RS",
     "wof:geomhash":"1a4a3a84829eef20842187fc7ace2402",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326639877,
-    "wof:lastmodified":1566611794,
+    "wof:lastmodified":1796066469,
     "wof:name":"Durici",
     "wof:parent_id":1108810123,
     "wof:placetype":"locality",

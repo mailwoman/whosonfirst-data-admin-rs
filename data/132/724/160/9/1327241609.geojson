@@ -27,6 +27,12 @@
     "lbl:bbox":"19.7718,43.69813,19.8118,43.73813",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8702539485843: \"1b755767-9021-4a7b-a87b-2299c17b45a2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3302773
+        "gn:id":3302773,
+        "ovtr:id":"1b755767-9021-4a7b-a87b-2299c17b45a2"
     },
     "wof:country":"RS",
     "wof:geomhash":"f519c94988264840e95d3068b461d120",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327241609,
-    "wof:lastmodified":1566611749,
+    "wof:lastmodified":1796066469,
     "wof:name":"Terzici",
     "wof:parent_id":1108809869,
     "wof:placetype":"locality",

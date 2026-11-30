@@ -27,6 +27,12 @@
     "lbl:bbox":"19.81778,43.78389,19.85778,43.82389",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8060036999287: \"e3cce548-5f73-4031-822a-17eb6b8aab22\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3319068
+        "gn:id":3319068,
+        "ovtr:id":"e3cce548-5f73-4031-822a-17eb6b8aab22"
     },
     "wof:country":"RS",
     "wof:geomhash":"e7557f0802d58a50467244917b384870",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243378363,
-    "wof:lastmodified":1566612583,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gugurici",
     "wof:parent_id":1108810123,
     "wof:placetype":"locality",

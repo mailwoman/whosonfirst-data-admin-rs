@@ -27,6 +27,12 @@
     "lbl:bbox":"20.78264,43.95919,20.82264,43.99919",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8763606167109: \"fa7d4277-ccd4-4f56-a0c2-9aac2b210011\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":862835
+        "gn:id":862835,
+        "ovtr:id":"fa7d4277-ccd4-4f56-a0c2-9aac2b210011"
     },
     "wof:country":"RS",
     "wof:geomhash":"ab8983ba590bd737f27dbbb1830908dd",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327040097,
-    "wof:lastmodified":1566611769,
+    "wof:lastmodified":1796066469,
     "wof:name":"Duriselo",
     "wof:parent_id":1108809931,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"19.31677,43.44762,19.35677,43.48762",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8333675645360: \"29b99882-6a67-4299-a7f7-124a41a9f7b4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3305038
+        "gn:id":3305038,
+        "ovtr:id":"29b99882-6a67-4299-a7f7-124a41a9f7b4"
     },
     "wof:country":"RS",
     "wof:geomhash":"6298663f394a60a57f39010037e53b98",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259698253,
-    "wof:lastmodified":1566612730,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gogesina",
     "wof:parent_id":1108810041,
     "wof:placetype":"locality",

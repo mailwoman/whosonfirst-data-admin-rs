@@ -27,6 +27,12 @@
     "lbl:bbox":"21.8236,43.38622,21.8636,43.42622",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8545855162834: \"a3d899e0-a3e8-4f32-9b0d-553d736218ac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":835593
+        "gn:id":835593,
+        "ovtr:id":"a3d899e0-a3e8-4f32-9b0d-553d736218ac"
     },
     "wof:country":"RS",
     "wof:geomhash":"f9b86f5e8f87ba419170d62178731827",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326448679,
-    "wof:lastmodified":1566611721,
+    "wof:lastmodified":1796066469,
     "wof:name":"Donja Paljina",
     "wof:parent_id":1108809879,
     "wof:placetype":"locality",

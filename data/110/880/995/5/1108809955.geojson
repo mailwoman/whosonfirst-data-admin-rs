@@ -14,6 +14,13 @@
     "lbl:longitude":21.953877,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 788709: \"Leskovac\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/788709"
+        }
+    ],
     "meso:adm1_alt":"P\u010dinjski",
     "meso:adm1_alt2":"P\u010dinja",
     "meso:adm1_loc":"\u041f\u0447\u0438\u045a\u0441\u043a\u0438",
@@ -195,7 +202,9 @@
         404228357
     ],
     "wof:breaches":[],
-    "wof:concordances":{},
+    "wof:concordances":{
+        "gn:id":788709
+    },
     "wof:country":"RS",
     "wof:created":1486594767,
     "wof:geomhash":"326258fb4c3d2e3bdee4643bbdb4be2a",
@@ -209,7 +218,7 @@
         }
     ],
     "wof:id":1108809955,
-    "wof:lastmodified":1566612307,
+    "wof:lastmodified":1796066469,
     "wof:name":"Leskovac",
     "wof:parent_id":85688329,
     "wof:placetype":"localadmin",

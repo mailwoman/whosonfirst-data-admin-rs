@@ -27,6 +27,12 @@
     "lbl:bbox":"20.13206,43.39321,20.17206,43.43321",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8920029272299: \"1dbcac0a-21b7-4cc1-8e42-ba13c6b96b63\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":835024
+        "gn:id":835024,
+        "ovtr:id":"1dbcac0a-21b7-4cc1-8e42-ba13c6b96b63"
     },
     "wof:country":"RS",
     "wof:geomhash":"5a2c8f96f625e8c7e39d19935031f11a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343377007,
-    "wof:lastmodified":1566611819,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kolvilje",
     "wof:parent_id":1108809905,
     "wof:placetype":"locality",

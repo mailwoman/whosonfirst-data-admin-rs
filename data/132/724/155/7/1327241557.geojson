@@ -27,6 +27,12 @@
     "lbl:bbox":"19.7012,43.83884,19.7412,43.87884",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8192922081474: \"efe2ffc4-5b0d-471c-9e25-a25061912905\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3303196
+        "gn:id":3303196,
+        "ovtr:id":"efe2ffc4-5b0d-471c-9e25-a25061912905"
     },
     "wof:country":"RS",
     "wof:geomhash":"a668682e7fd1d36cc01c7e057438c43a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327241557,
-    "wof:lastmodified":1566611753,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krstonjevici",
     "wof:parent_id":1108810123,
     "wof:placetype":"locality",

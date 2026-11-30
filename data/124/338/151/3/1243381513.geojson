@@ -27,6 +27,12 @@
     "lbl:bbox":"19.78222,43.78194,19.82222,43.82194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8842029464979: \"e2925959-161d-4997-b238-8a4486d04145\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3319069
+        "gn:id":3319069,
+        "ovtr:id":"e2925959-161d-4997-b238-8a4486d04145"
     },
     "wof:country":"RS",
     "wof:geomhash":"caf67088d0669fe682f910df9017961c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243381513,
-    "wof:lastmodified":1566612575,
+    "wof:lastmodified":1796066469,
     "wof:name":"Trifanovici",
     "wof:parent_id":1108809869,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"19.82167,43.8075,19.86167,43.8475",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8458427481489: \"55102974-8166-4452-be7d-e48de06ad3e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3319071
+        "gn:id":3319071,
+        "ovtr:id":"55102974-8166-4452-be7d-e48de06ad3e4"
     },
     "wof:country":"RS",
     "wof:geomhash":"c6cd0d6026efffaa76ec8c26dd54091c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326648039,
-    "wof:lastmodified":1566611787,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mahanjici",
     "wof:parent_id":1108810123,
     "wof:placetype":"locality",

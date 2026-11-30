@@ -14,6 +14,13 @@
     "lbl:longitude":20.599956,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 789107: \"Kraljevo\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/789107"
+        }
+    ],
     "meso:adm1_alt":"Ra\u0161ki",
     "meso:adm1_alt2":"Ra\u0161ka",
     "meso:adm1_loc":"\u0420\u0430\u0448\u043a\u0438",
@@ -180,7 +187,9 @@
         404228357
     ],
     "wof:breaches":[],
-    "wof:concordances":{},
+    "wof:concordances":{
+        "gn:id":789107
+    },
     "wof:country":"RS",
     "wof:created":1486594765,
     "wof:geomhash":"895056f712cd8c275a3d79971cb677dd",
@@ -194,7 +203,7 @@
         }
     ],
     "wof:id":1108809933,
-    "wof:lastmodified":1566612308,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kraljevo",
     "wof:parent_id":85688273,
     "wof:placetype":"localadmin",

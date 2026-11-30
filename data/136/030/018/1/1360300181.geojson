@@ -27,6 +27,12 @@
     "lbl:bbox":"21.45206,44.44127,21.49206,44.48127",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8937991892456: \"db419feb-1917-4843-aaf7-b36b211887a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":837087
+        "gn:id":837087,
+        "ovtr:id":"db419feb-1917-4843-aaf7-b36b211887a8"
     },
     "wof:country":"RS",
     "wof:geomhash":"86d74f251334086c3ca27733b35f7845",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1360300181,
-    "wof:lastmodified":1566612416,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mala Stana",
     "wof:parent_id":1108810027,
     "wof:placetype":"locality",

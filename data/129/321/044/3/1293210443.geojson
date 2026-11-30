@@ -27,6 +27,12 @@
     "lbl:bbox":"19.14194,44.40667,19.18194,44.44667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8468747591523: \"9b6051ea-1936-4b4c-a719-954a3b3d3f94\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3272765
+        "gn:id":3272765,
+        "ovtr:id":"9b6051ea-1936-4b4c-a719-954a3b3d3f94"
     },
     "wof:country":"RS",
     "wof:geomhash":"51c95e6ce6ea98f8532eb71abb984997",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293210443,
-    "wof:lastmodified":1566612018,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krstici",
     "wof:parent_id":1108809971,
     "wof:placetype":"locality",

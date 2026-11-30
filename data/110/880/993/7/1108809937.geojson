@@ -14,6 +14,13 @@
     "lbl:longitude":21.355803,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 788975: \"Kru\u0161evac\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/788975"
+        }
+    ],
     "meso:adm1_alt":"Rasinski",
     "meso:adm1_alt2":"Rasina",
     "meso:adm1_loc":"\u0420\u0430\u0441\u0438\u043d\u0441\u043a\u0438",
@@ -36,7 +43,9 @@
         404228357
     ],
     "wof:breaches":[],
-    "wof:concordances":{},
+    "wof:concordances":{
+        "gn:id":788975
+    },
     "wof:country":"RS",
     "wof:created":1486594766,
     "wof:geomhash":"db75fbbd491a869a502886cc23fcd491",
@@ -50,7 +59,7 @@
         }
     ],
     "wof:id":1108809937,
-    "wof:lastmodified":1566612307,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krusevac",
     "wof:parent_id":85688243,
     "wof:placetype":"localadmin",

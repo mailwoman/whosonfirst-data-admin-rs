@@ -27,6 +27,12 @@
     "lbl:bbox":"19.87279,43.38467,19.91279,43.42467",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8739847086142: \"3649f98d-c6e7-4ebe-a6e5-92640ad5240c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3306198
+        "gn:id":3306198,
+        "ovtr:id":"3649f98d-c6e7-4ebe-a6e5-92640ad5240c"
     },
     "wof:country":"RS",
     "wof:geomhash":"3c98e3ef2f387f716e27536b3858bf65",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242596013,
-    "wof:lastmodified":1566612606,
+    "wof:lastmodified":1796066469,
     "wof:name":"Durinovici",
     "wof:parent_id":1108809993,
     "wof:placetype":"locality",

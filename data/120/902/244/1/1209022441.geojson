@@ -27,6 +27,12 @@
     "lbl:bbox":"22.27003,42.76733,22.31003,42.80733",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8805959350006: \"25efcfa0-b07a-4465-99f0-5607fe33f2ef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":835258
+        "gn:id":835258,
+        "ovtr:id":"25efcfa0-b07a-4465-99f0-5607fe33f2ef"
     },
     "wof:country":"RS",
     "wof:geomhash":"0909eb6304e8efdb159900a0c323548a",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209022441,
-    "wof:lastmodified":1566612184,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lazarcevci",
     "wof:parent_id":85633755,
     "wof:placetype":"locality",

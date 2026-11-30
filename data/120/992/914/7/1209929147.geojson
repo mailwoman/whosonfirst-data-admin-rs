@@ -27,6 +27,12 @@
     "lbl:bbox":"19.21006,43.49236,19.25006,43.53236",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8532324393509: \"83c53ecd-b33b-47c0-963c-e9322418b7c7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3297770
+        "gn:id":3297770,
+        "ovtr:id":"83c53ecd-b33b-47c0-963c-e9322418b7c7"
     },
     "wof:country":"RS",
     "wof:geomhash":"4fef58c431c0de231a4df68693ab43b1",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209929147,
-    "wof:lastmodified":1566612172,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kukorovici",
     "wof:parent_id":1108810041,
     "wof:placetype":"locality",

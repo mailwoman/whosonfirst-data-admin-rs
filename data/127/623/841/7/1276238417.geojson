@@ -27,6 +27,12 @@
     "lbl:bbox":"20.53995,44.89802,20.57995,44.93802",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8434400960360: \"722f784c-f89d-4081-907a-299ecac82ca5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":845621
+        "gn:id":845621,
+        "ovtr:id":"722f784c-f89d-4081-907a-299ecac82ca5"
     },
     "wof:country":"RS",
     "wof:geomhash":"eb1cc082b878309089f4de4d394c12a6",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276238417,
-    "wof:lastmodified":1566612086,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jalucki Rit",
     "wof:parent_id":1108810015,
     "wof:placetype":"locality",

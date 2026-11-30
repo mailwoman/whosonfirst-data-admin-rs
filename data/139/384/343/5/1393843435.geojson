@@ -14,6 +14,13 @@
     "lbl:latitude":44.84196,
     "lbl:longitude":20.375221,
     "lbl:max_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 783920: \"Zemun\t44.8458\t20.40116\tP\tPPLA3\tRS, population 155591\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/783920"
+        }
+    ],
     "mps:latitude":44.84196,
     "mps:longitude":20.375221,
     "mz:hierarchy_label":1,
@@ -112,7 +119,9 @@
         890476941
     ],
     "wof:breaches":[],
-    "wof:concordances":{},
+    "wof:concordances":{
+        "gn:id":783920
+    },
     "wof:country":"RS",
     "wof:geomhash":"6c852bf16b650ff522a9e48417fbe7f3",
     "wof:hierarchy":[
@@ -127,7 +136,7 @@
         }
     ],
     "wof:id":1393843435,
-    "wof:lastmodified":1566612452,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zemun",
     "wof:parent_id":890476941,
     "wof:placetype":"borough",

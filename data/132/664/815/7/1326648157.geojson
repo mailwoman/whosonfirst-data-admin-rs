@@ -27,6 +27,12 @@
     "lbl:bbox":"21.39719,43.28657,21.43719,43.32657",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8282812796421: \"3c1ee8fb-1565-4885-8633-6ac595ca2190\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":834508
+        "gn:id":834508,
+        "ovtr:id":"3c1ee8fb-1565-4885-8633-6ac595ca2190"
     },
     "wof:country":"RS",
     "wof:geomhash":"00e54dd70ddf9e75d8325857c6601924",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326648157,
-    "wof:lastmodified":1566611789,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krnjigrad",
     "wof:parent_id":1108810045,
     "wof:placetype":"locality",

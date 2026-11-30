@@ -27,6 +27,12 @@
     "lbl:bbox":"20.12661,44.77369,20.16661,44.81369",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8548668244084: \"f6b70547-d5bf-495e-86eb-4af154ef7432\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":787073
+        "gn:id":787073,
+        "ovtr:id":"f6b70547-d5bf-495e-86eb-4af154ef7432"
     },
     "wof:country":"RS",
     "wof:geomhash":"87491f1ef1dee22931bf67612cc5eee6",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1225954383,
-    "wof:lastmodified":1566612748,
+    "wof:lastmodified":1796066469,
     "wof:name":"Petrovicic",
     "wof:parent_id":1108810099,
     "wof:placetype":"locality",

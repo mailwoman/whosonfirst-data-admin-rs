@@ -27,6 +27,12 @@
     "lbl:bbox":"19.30574,43.4366,19.34574,43.4766",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8254781796486: \"e9920d94-cd97-48de-bf8a-9acca4532b37\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3305035
+        "gn:id":3305035,
+        "ovtr:id":"e9920d94-cd97-48de-bf8a-9acca4532b37"
     },
     "wof:country":"RS",
     "wof:geomhash":"e235655a1b1e057d43f1b953868e2183",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226554419,
-    "wof:lastmodified":1566612816,
+    "wof:lastmodified":1796066469,
     "wof:name":"Klage",
     "wof:parent_id":1108810041,
     "wof:placetype":"locality",
